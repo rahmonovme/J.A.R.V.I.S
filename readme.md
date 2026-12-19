@@ -1,7 +1,34 @@
-# J.A.R.V.I.S
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="J.A.R.V.I.S — Just A Rather Very Intelligent System. A desktop AI assistant on the Gemini Live API." width="100%">
+</p>
 
-**Just A Rather Very Intelligent System**  
-An advanced AI personal assistant powered by Google Gemini Live API with real-time voice interaction, smart task execution, multi-monitor awareness, and voice-activated wake word detection.
+<p align="center">
+  <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python 3.11+ (setup installs 3.12 if needed)">
+  <img src="https://img.shields.io/badge/Gemini-Live%20API-4285F4?logo=googlegemini&logoColor=white" alt="Gemini Live API">
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555" alt="Windows, macOS, Linux">
+  <a href="https://github.com/rahmonovme/J.A.R.V.I.S/commits/main"><img src="https://img.shields.io/github/last-commit/rahmonovme/J.A.R.V.I.S?color=7fb0ff" alt="Last commit"></a>
+</p>
+
+<p align="center">
+  <a href="#-features">Features</a> ·
+  <a href="#%EF%B8%8F-installation">Install</a> ·
+  <a href="#-project-structure">Structure</a> ·
+  <a href="#-api-configuration">API key</a> ·
+  <a href="https://github.com/rahmonovme/.github/blob/main/CONTRIBUTING.md">Contributing</a>
+</p>
+
+> **J.A.R.V.I.S** is a voice-first desktop assistant: talk to it in real time through the Gemini Live API,
+> and it plans and runs multi-step tasks on your computer — opening apps, managing windows across monitors,
+> searching the web, controlling Bluetooth LEDs — then checks the screen to confirm they actually worked.
+
+**Quick start**
+
+```bash
+git clone https://github.com/rahmonovme/J.A.R.V.I.S.git
+cd J.A.R.V.I.S
+python setup.py   # creates the virtual env and installs dependencies
+python main.py    # first launch asks for your Gemini API key
+```
 
 ---
 
