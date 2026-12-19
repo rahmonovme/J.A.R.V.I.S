@@ -233,10 +233,20 @@ JARVIS uses the Google Gemini API. You need a Gemini API key:
 
 ---
 
+## 🙏 Acknowledgements
+
+J.A.R.V.I.S started from **[FatihMakes](https://github.com/FatihMakes)**' open "Mark" JARVIS project.
+Its agent, action and memory structure comes from that work. This version builds on it with a
+pywebview desktop UI, sleep mode with wake-word detection, extra YouTube controls, secure mobile
+connection, and an automated cross-platform setup script — see the commit history for every change.
+Thank you to FatihMakes for sharing the original.
+
 ## 📝 License
 
-This project is for educational and personal use.
+Licensed under **[CC BY-NC 4.0](LICENSE)**, the same license as the original project: you may use,
+share and adapt it **for non-commercial purposes**, with credit to FatihMakes and to this repository.
+Commercial use is not permitted.
 
 ---
 
-*Built by [Rahmonov.me](https://www.instagram.com/rahmonov.me)*
+*Maintained by [Ismoil Rahmonov](https://ismoilrahmonov.com) · based on work by [FatihMakes](https://github.com/FatihMakes)*
